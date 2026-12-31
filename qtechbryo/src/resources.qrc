@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="Banner.qml">Banner.qml</file>
+        <file alias="ChatPane.qml">ChatPane.qml</file>
+        <file alias="ChatWindow.qml">ChatWindow.qml</file>
+        <file alias="DialogButtons.qml">DialogButtons.qml</file>
+        <file alias="RenameDialog.qml">RenameDialog.qml</file>
+        <file alias="qtechbryo.svg">../share/qtechbryo.svg</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+        <file alias="i18n/ar.json">i18n/ar.json</file>
+        <file alias="i18n/da.json">i18n/da.json</file>
+        <file alias="i18n/de.json">i18n/de.json</file>
+        <file alias="i18n/es.json">i18n/es.json</file>
+        <file alias="i18n/fr.json">i18n/fr.json</file>
+        <file alias="i18n/pt-BR.json">i18n/pt-BR.json</file>
+    </qresource>
+</RCC>

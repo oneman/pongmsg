@@ -1,0 +1,62 @@
+{
+  "%Ln pings": {
+    "one": "%Ln ping",
+    "many": "%Ln de pings",
+    "other": "%Ln pings"
+  },
+  "BREAKING PING": "PING DE DERNIÈRE MINUTE",
+  "Cancel": "Annuler",
+  "Close the window and stay in the tray": "Fermer la fenêtre et rester dans la barre",
+  "Could not ask for a file: %1": "Impossible de demander un fichier : %1",
+  "Could not export: %1": "Exportation impossible : %1",
+  "Could not import: %1": "Importation impossible : %1",
+  "Could not save the names: %1": "Impossible d'enregistrer les noms : %1",
+  "Could not send: %1": "Envoi impossible : %1",
+  "Could not write the log: %1": "Impossible d'écrire le journal : %1",
+  "Export names": "Exporter les noms",
+  "Exported %Ln names.": {
+    "one": "%Ln nom exporté.",
+    "many": "%Ln de noms exportés.",
+    "other": "%Ln noms exportés."
+  },
+  "IPv6 address": "Adresse IPv6",
+  "Import names": "Importer des noms",
+  "Imported %Ln names.": {
+    "one": "%Ln nom importé.",
+    "many": "%Ln de noms importés.",
+    "other": "%Ln noms importés."
+  },
+  "Install espeak-ng to have messages read out.": "Installez espeak-ng pour faire lire les messages.",
+  "Message": "Message",
+  "Name": "Nom",
+  "New chat": "Nouvelle discussion",
+  "No sound: PipeWire is not running.": "Pas de son : PipeWire n'est pas lancé.",
+  "Nobody has pinged you yet. Press Ctrl+N to ping someone.": "Personne ne vous a encore envoyé de ping. Appuyez sur Ctrl+N pour en envoyer un.",
+  "Not listening for pings yet. Run this in a terminal, then come back:": "Pas encore à l'écoute des pings. Lancez ceci dans un terminal, puis revenez :",
+  "Not listening: qtechbryo-capture is not installed.": "Pas à l'écoute : qtechbryo-capture n'est pas installé.",
+  "Not listening: the listener stopped.": "Pas à l'écoute : le récepteur s'est arrêté.",
+  "OK": "OK",
+  "Only printable ASCII characters fit in a ping.": "Un ping ne peut contenir que des caractères ASCII imprimables.",
+  "Own window": "Fenêtre séparée",
+  "Play sounds": "Jouer les sons",
+  "Quit": "Quitter",
+  "Read messages out": "Lire les messages à voix haute",
+  "Rename": "Renommer",
+  "Send the message": "Envoyer le message",
+  "Settings": "Paramètres",
+  "Show messages on screen": "Afficher les messages à l'écran",
+  "Show or hide the shortcuts": "Afficher ou masquer les raccourcis",
+  "Skipped %Ln lines.": {
+    "one": "%Ln ligne ignorée.",
+    "many": "%Ln de lignes ignorées.",
+    "other": "%Ln lignes ignorées."
+  },
+  "Switch chats": "Changer de discussion",
+  "That is not an IPv6 address. One on your own network ends in its interface, as in fe80::1%wlan0.": "Ce n'est pas une adresse IPv6. Une adresse de votre réseau se termine par son interface, comme fe80::1%wlan0.",
+  "The log is full at %Ln messages. New ones are not saved.": {
+    "one": "Le journal est plein avec %Ln message. Les nouveaux ne sont pas enregistrés.",
+    "many": "Le journal est plein avec %Ln de messages. Les nouveaux ne sont pas enregistrés.",
+    "other": "Le journal est plein avec %Ln messages. Les nouveaux ne sont pas enregistrés."
+  },
+  "Turn sounds on or off": "Activer ou couper les sons"
+}

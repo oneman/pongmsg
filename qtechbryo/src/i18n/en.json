@@ -1,0 +1,57 @@
+{
+  "%Ln pings": {
+    "one": "%Ln ping",
+    "other": "%Ln pings"
+  },
+  "BREAKING PING": "BREAKING PING",
+  "Cancel": "Cancel",
+  "Close the window and stay in the tray": "Close the window and stay in the tray",
+  "Could not ask for a file: %1": "Could not ask for a file: %1",
+  "Could not export: %1": "Could not export: %1",
+  "Could not import: %1": "Could not import: %1",
+  "Could not save the names: %1": "Could not save the names: %1",
+  "Could not send: %1": "Could not send: %1",
+  "Could not write the log: %1": "Could not write the log: %1",
+  "Export names": "Export names",
+  "Exported %Ln names.": {
+    "one": "Exported %Ln name.",
+    "other": "Exported %Ln names."
+  },
+  "IPv6 address": "IPv6 address",
+  "Import names": "Import names",
+  "Imported %Ln names.": {
+    "one": "Imported %Ln name.",
+    "other": "Imported %Ln names."
+  },
+  "Install espeak-ng to have messages read out.": "Install espeak-ng to have messages read out.",
+  "Message": "Message",
+  "Name": "Name",
+  "New chat": "New chat",
+  "No sound: PipeWire is not running.": "No sound: PipeWire is not running.",
+  "Nobody has pinged you yet. Press Ctrl+N to ping someone.": "Nobody has pinged you yet. Press Ctrl+N to ping someone.",
+  "Not listening for pings yet. Run this in a terminal, then come back:": "Not listening for pings yet. Run this in a terminal, then come back:",
+  "Not listening: qtechbryo-capture is not installed.": "Not listening: qtechbryo-capture is not installed.",
+  "Not listening: the listener stopped.": "Not listening: the listener stopped.",
+  "OK": "OK",
+  "Only printable ASCII characters fit in a ping.": "Only printable ASCII characters fit in a ping.",
+  "Own window": "Own window",
+  "Play sounds": "Play sounds",
+  "Quit": "Quit",
+  "Read messages out": "Read messages out",
+  "Rename": "Rename",
+  "Send the message": "Send the message",
+  "Settings": "Settings",
+  "Show messages on screen": "Show messages on screen",
+  "Show or hide the shortcuts": "Show or hide the shortcuts",
+  "Skipped %Ln lines.": {
+    "one": "Skipped %Ln line.",
+    "other": "Skipped %Ln lines."
+  },
+  "Switch chats": "Switch chats",
+  "That is not an IPv6 address. One on your own network ends in its interface, as in fe80::1%wlan0.": "That is not an IPv6 address. One on your own network ends in its interface, as in fe80::1%wlan0.",
+  "The log is full at %Ln messages. New ones are not saved.": {
+    "one": "The log is full at %Ln message. New ones are not saved.",
+    "other": "The log is full at %Ln messages. New ones are not saved."
+  },
+  "Turn sounds on or off": "Turn sounds on or off"
+}

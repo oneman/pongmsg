@@ -1,0 +1,8 @@
+# Only the small capture helper may open a packet socket.
+post_install() {
+  setcap cap_net_raw+ep usr/lib/qtechbryo/qtechbryo-capture
+}
+
+post_upgrade() {
+  post_install
+}

@@ -34,7 +34,20 @@ install: techbryo techbryo-capture
 	 $(DESTDIR)$(PREFIX)/share/icons/hicolor/scalable/apps/org.techbryo.svg
 	[ -n "$(DESTDIR)" ] || setcap cap_net_raw+ep $(LIBEXECDIR)/techbryo-capture
 
+# The Qt version, built with cmake in its own directory
+qtechbryo:
+	qtechbryo/bin/build
+
+qtechbryo-test:
+	qtechbryo/bin/test
+
+# Repeat setcap after each install
+qtechbryo-install: qtechbryo
+	cmake --install qtechbryo/build --prefix $(HOME)/.local
+	sudo setcap cap_net_raw+ep $(HOME)/.local/lib/qtechbryo/qtechbryo-capture
+
 clean:
+	rm -rf qtechbryo/build
 	rm -f pongmsgd pongmsg techbryo techbryo-capture
 
-.PHONY: all setcap install clean
+.PHONY: all setcap install clean qtechbryo qtechbryo-test qtechbryo-install

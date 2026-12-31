@@ -1,0 +1,57 @@
+{
+  "%Ln pings": {
+    "one": "%Ln ping",
+    "other": "%Ln ping"
+  },
+  "BREAKING PING": "BREAKING PING",
+  "Cancel": "Annuller",
+  "Close the window and stay in the tray": "Luk vinduet, og bliv i statusfeltet",
+  "Could not ask for a file: %1": "Kunne ikke spørge efter en fil: %1",
+  "Could not export: %1": "Kunne ikke eksportere: %1",
+  "Could not import: %1": "Kunne ikke importere: %1",
+  "Could not save the names: %1": "Kunne ikke gemme navnene: %1",
+  "Could not send: %1": "Kunne ikke sende: %1",
+  "Could not write the log: %1": "Kunne ikke skrive loggen: %1",
+  "Export names": "Eksporter navne",
+  "Exported %Ln names.": {
+    "one": "Eksporterede %Ln navn.",
+    "other": "Eksporterede %Ln navne."
+  },
+  "IPv6 address": "IPv6-adresse",
+  "Import names": "Importer navne",
+  "Imported %Ln names.": {
+    "one": "Importerede %Ln navn.",
+    "other": "Importerede %Ln navne."
+  },
+  "Install espeak-ng to have messages read out.": "Installer espeak-ng for at få beskeder læst op.",
+  "Message": "Besked",
+  "Name": "Navn",
+  "New chat": "Ny chat",
+  "No sound: PipeWire is not running.": "Ingen lyd: PipeWire kører ikke.",
+  "Nobody has pinged you yet. Press Ctrl+N to ping someone.": "Ingen har pinget dig endnu. Tryk på Ctrl+N for at pinge nogen.",
+  "Not listening for pings yet. Run this in a terminal, then come back:": "Lytter ikke efter ping endnu. Kør dette i en terminal, og kom så tilbage:",
+  "Not listening: qtechbryo-capture is not installed.": "Lytter ikke: qtechbryo-capture er ikke installeret.",
+  "Not listening: the listener stopped.": "Lytter ikke: lytteren stoppede.",
+  "OK": "OK",
+  "Only printable ASCII characters fit in a ping.": "Kun synlige ASCII-tegn kan være i et ping.",
+  "Own window": "Eget vindue",
+  "Play sounds": "Afspil lyde",
+  "Quit": "Afslut",
+  "Read messages out": "Læs beskeder op",
+  "Rename": "Omdøb",
+  "Send the message": "Send beskeden",
+  "Settings": "Indstillinger",
+  "Show messages on screen": "Vis beskeder på skærmen",
+  "Show or hide the shortcuts": "Vis eller skjul genvejene",
+  "Skipped %Ln lines.": {
+    "one": "Sprang %Ln linje over.",
+    "other": "Sprang %Ln linjer over."
+  },
+  "Switch chats": "Skift chat",
+  "That is not an IPv6 address. One on your own network ends in its interface, as in fe80::1%wlan0.": "Det er ikke en IPv6-adresse. En på dit eget netværk slutter med sin grænseflade, som i fe80::1%wlan0.",
+  "The log is full at %Ln messages. New ones are not saved.": {
+    "one": "Loggen er fuld med %Ln besked. Nye gemmes ikke.",
+    "other": "Loggen er fuld med %Ln beskeder. Nye gemmes ikke."
+  },
+  "Turn sounds on or off": "Slå lyde til eller fra"
+}

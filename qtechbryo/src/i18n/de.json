@@ -1,0 +1,57 @@
+{
+  "%Ln pings": {
+    "one": "%Ln Ping",
+    "other": "%Ln Pings"
+  },
+  "BREAKING PING": "EILMELDUNG: PING",
+  "Cancel": "Abbrechen",
+  "Close the window and stay in the tray": "Fenster schließen und in der Leiste bleiben",
+  "Could not ask for a file: %1": "Dateiauswahl fehlgeschlagen: %1",
+  "Could not export: %1": "Export fehlgeschlagen: %1",
+  "Could not import: %1": "Import fehlgeschlagen: %1",
+  "Could not save the names: %1": "Namen konnten nicht gespeichert werden: %1",
+  "Could not send: %1": "Senden fehlgeschlagen: %1",
+  "Could not write the log: %1": "Protokoll konnte nicht geschrieben werden: %1",
+  "Export names": "Namen exportieren",
+  "Exported %Ln names.": {
+    "one": "%Ln Name exportiert.",
+    "other": "%Ln Namen exportiert."
+  },
+  "IPv6 address": "IPv6-Adresse",
+  "Import names": "Namen importieren",
+  "Imported %Ln names.": {
+    "one": "%Ln Name importiert.",
+    "other": "%Ln Namen importiert."
+  },
+  "Install espeak-ng to have messages read out.": "Installiere espeak-ng, um Nachrichten vorlesen zu lassen.",
+  "Message": "Nachricht",
+  "Name": "Name",
+  "New chat": "Neuer Chat",
+  "No sound: PipeWire is not running.": "Kein Ton: PipeWire läuft nicht.",
+  "Nobody has pinged you yet. Press Ctrl+N to ping someone.": "Noch hat dich niemand angepingt. Drücke Ctrl+N, um jemanden anzupingen.",
+  "Not listening for pings yet. Run this in a terminal, then come back:": "Es wird noch nicht auf Pings gehört. Führe dies in einem Terminal aus und komm dann zurück:",
+  "Not listening: qtechbryo-capture is not installed.": "Kein Empfang: qtechbryo-capture ist nicht installiert.",
+  "Not listening: the listener stopped.": "Kein Empfang: Der Empfänger wurde beendet.",
+  "OK": "OK",
+  "Only printable ASCII characters fit in a ping.": "In einen Ping passen nur druckbare ASCII-Zeichen.",
+  "Own window": "Eigenes Fenster",
+  "Play sounds": "Töne abspielen",
+  "Quit": "Beenden",
+  "Read messages out": "Nachrichten vorlesen",
+  "Rename": "Umbenennen",
+  "Send the message": "Nachricht senden",
+  "Settings": "Einstellungen",
+  "Show messages on screen": "Nachrichten auf dem Bildschirm zeigen",
+  "Show or hide the shortcuts": "Tastenkürzel ein- oder ausblenden",
+  "Skipped %Ln lines.": {
+    "one": "%Ln Zeile übersprungen.",
+    "other": "%Ln Zeilen übersprungen."
+  },
+  "Switch chats": "Chat wechseln",
+  "That is not an IPv6 address. One on your own network ends in its interface, as in fe80::1%wlan0.": "Das ist keine IPv6-Adresse. Eine im eigenen Netzwerk endet mit ihrer Schnittstelle, wie in fe80::1%wlan0.",
+  "The log is full at %Ln messages. New ones are not saved.": {
+    "one": "Das Protokoll ist mit %Ln Nachricht voll. Neue werden nicht gespeichert.",
+    "other": "Das Protokoll ist mit %Ln Nachrichten voll. Neue werden nicht gespeichert."
+  },
+  "Turn sounds on or off": "Töne ein- oder ausschalten"
+}

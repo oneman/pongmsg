@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Qtechbryo
+Comment=Chat over ping
+Comment[ar]=الدردشة عبر ping
+Comment[da]=Chat over ping
+Comment[de]=Chatten über Ping
+Comment[es]=Chat por ping
+Comment[fr]=Discuter par ping
+Comment[pt_BR]=Conversa por ping
+Exec=qtechbryo
+Icon=qtechbryo
+Terminal=false
+Categories=Network;Chat;
+StartupWMClass=qtechbryo
