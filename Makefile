@@ -1,10 +1,12 @@
 CFLAGS ?= -O2 -g
 CFLAGS += -std=gnu11 -Wall -Wextra
 
-pongmsgd: pongmsgd.c
+all: pongmsgd pongmsg
+
+%: %.c
 	$(CC) $(CPPFLAGS) $(CFLAGS) $(LDFLAGS) -o $@ $<
 
 clean:
-	rm -f pongmsgd
+	rm -f pongmsgd pongmsg
 
-.PHONY: clean
+.PHONY: all clean
