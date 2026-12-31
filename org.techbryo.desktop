@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Techbryo
+Comment=Chat over ping
+Exec=techbryo
+Icon=org.techbryo
+Terminal=false
+Categories=Network;Chat;
